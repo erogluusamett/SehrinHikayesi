@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5785d4a6-9321-4734-a887-94be25ef878c" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="2vazB1452k1iFauR6iHAh52KKXe" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;Spring Boot.SehrinHikayesiApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/hp/Desktop/Distributed-Systems-Course-main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.repository.indices&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
+    ]
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="SehrinHikayesiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="SehrinHikayesi" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.SehrinHikayesi.SehrinHikayesiApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SehrinHikayesiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="SehrinHikayesi" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.SehrinHikayesi.SehrinHikayesiApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9f38398b9061-39b83d9b5494-intellij.indexing.shared.core-IU-241.15989.150" />
+        <option value="bundled-js-predefined-1d06a55b98c1-91d5c284f522-JavaScript-IU-241.15989.150" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5785d4a6-9321-4734-a887-94be25ef878c" name="Changes" comment="" />
+      <created>1744397836192</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1744397836192</updated>
+      <workItem from="1744397837561" duration="6939000" />
+      <workItem from="1744461136557" duration="8967000" />
+      <workItem from="1744488787507" duration="5010000" />
+      <workItem from="1744560965027" duration="168000" />
+      <workItem from="1744561341960" duration="3391000" />
+      <workItem from="1744635336417" duration="12341000" />
+      <workItem from="1744708135987" duration="6177000" />
+      <workItem from="1745581348125" duration="59000" />
+      <workItem from="1746034140169" duration="1245000" />
+      <workItem from="1746715765086" duration="15901000" />
+      <workItem from="1746878618522" duration="10427000" />
+      <workItem from="1746890999340" duration="17017000" />
+      <workItem from="1746971572238" duration="9681000" />
+      <workItem from="1747135220584" duration="9673000" />
+      <workItem from="1747151526005" duration="9544000" />
+      <workItem from="1747234964710" duration="3084000" />
+      <workItem from="1747244480223" duration="18290000" />
+      <workItem from="1747268557328" duration="6563000" />
+      <workItem from="1747293029255" duration="11236000" />
+      <workItem from="1747313209071" duration="3062000" />
+      <workItem from="1747572654225" duration="8451000" />
+      <workItem from="1747615808482" duration="596000" />
+      <workItem from="1747664412556" duration="5543000" />
+      <workItem from="1747954067094" duration="460000" />
+      <workItem from="1748014040641" duration="13484000" />
+      <workItem from="1748042020525" duration="996000" />
+      <workItem from="1748070526492" duration="6125000" />
+      <workItem from="1748080635603" duration="183000" />
+      <workItem from="1748080918516" duration="173000" />
+      <workItem from="1748085078287" duration="331000" />
+      <workItem from="1748086867349" duration="3509000" />
+      <workItem from="1751144460592" duration="1292000" />
+      <workItem from="1751295769726" duration="804000" />
+      <workItem from="1751991988660" duration="807000" />
+      <workItem from="1752672556004" duration="440000" />
+      <workItem from="1755796512190" duration="1045000" />
+      <workItem from="1764173374049" duration="144000" />
+      <workItem from="1764233407802" duration="374000" />
+      <workItem from="1764246086179" duration="1506000" />
+      <workItem from="1767873179694" duration="622000" />
+      <workItem from="1774504230706" duration="112000" />
+      <workItem from="1776014448190" duration="6094000" />
+      <workItem from="1776849663210" duration="929000" />
+      <workItem from="1777492333218" duration="2000" />
+      <workItem from="1781108209140" duration="3012000" />
+      <workItem from="1781179555487" duration="601000" />
+      <workItem from="1781636913280" duration="112000" />
+      <workItem from="1784422127105" duration="834000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

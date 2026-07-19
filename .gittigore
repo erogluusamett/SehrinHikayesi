@@ -1,0 +1,15 @@
+# Backend
+SehrinHikayesi/target/
+
+# Frontend
+sehrin-hikayesi-frontend/node_modules/
+sehrin-hikayesi-frontend/build/
+sehrin-hikayesi-frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store

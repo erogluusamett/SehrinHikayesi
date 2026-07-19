@@ -1,0 +1,73 @@
+.feed-container {
+    background-color: transparent; /* veya #000 */
+    color: white;
+    min-height: 100vh;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.city-title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.post-list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 20px;
+    align-items: center;  /* 📌 Tüm postları yatayda ortala */
+}
+
+
+.no-post {
+    text-align: center;
+    color: #888;
+}
+.page-content {
+    margin-left: 80px; /* Sidebar genişliği kadar */
+    padding: 20px;
+}
+
+.weather-widget {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background-color: #1C2C48;
+    color: white;
+    border-radius: 12px;
+    padding: 14px 20px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.weather-icon {
+    font-size: 36px;
+}
+
+.weather-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.weather-temp {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.weather-desc {
+    font-size: 13px;
+    text-transform: capitalize;
+    color: #ccc;
+}
+
+.weather-details {
+    display: flex;
+    gap: 14px;
+    font-size: 13px;
+    color: #ccc;
+    flex-wrap: wrap;
+    margin-left: auto;
+}
